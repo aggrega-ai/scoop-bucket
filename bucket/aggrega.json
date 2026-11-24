@@ -1,13 +1,13 @@
 {
     "##": "Written by every Aggrega release from packaging/scoop/aggrega.json.in in https://github.com/aggrega-ai/aggrega-cli; a change made here is replaced by the next release.",
-    "version": "0.10.2",
+    "version": "0.10.3",
     "description": "Deterministic ahead-of-time compiler for deployment artifacts",
     "homepage": "https://aggrega.ai",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/aggrega-ai/aggrega-cli/releases/download/v0.10.2/aggrega-0.10.2-windows-amd64.exe#/aggrega.exe",
-            "hash": "3f94424e68e563834c3da0f8cc8f0fd1bd17f3669180370bf8e67f715c59b67a"
+            "url": "https://github.com/aggrega-ai/aggrega-cli/releases/download/v0.10.3/aggrega-0.10.3-windows-amd64.exe#/aggrega.exe",
+            "hash": "8f8d29d69f1c4f80d82d8947135ebdf03af3d4d226ef32ecc781d1a35594e02e"
         }
     },
     "bin": "aggrega.exe",
